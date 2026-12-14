@@ -244,9 +244,12 @@ function start() {
   // デモモードでは、地図をクリックした場所を、誤差5mの現在地として扱う
   if (DEMO_MODE) {
     setStatus('デモモード: 地図をクリックした場所を現在地として扱います。');
-    map.on('click', (event) => {
+    const moveTo = (event) => {
       handlePosition({ lat: event.latlng.lat, lng: event.latlng.lng, accuracy: 5, time: Date.now() });
-    });
+    };
+    map.on('click', moveTo);
+    // チェックポイントの印をクリックしたときも、その場所を現在地にする
+    for (const marker of checkpointMarkers.values()) marker.on('click', moveTo);
     return;
   }
 
