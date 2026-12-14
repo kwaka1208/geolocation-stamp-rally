@@ -33,11 +33,23 @@ URL の末尾に `?demo` を付けると、地図をクリックした場所を�
 - 保存するのは、どのスタンプをいつ押したかだけです（ブラウザの localStorage）
 - サンプルのチェックポイント（上野公園）の座標は目安です
 
-## 使っているもの
-
-- 地図ライブラリ: [Leaflet](https://leafletjs.com/) 1.9.4
-- 地図: [地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)（出典の表記が必要）
-
 ## ライセンス
 
-[MIT License](LICENSE) です。改変して、自分の町のスタンプラリーとして自由に公開できます。地図（地理院タイル）とLeafletには、それぞれの利用条件があります。
+このテンプレートは [MIT License](LICENSE) で公開しています。
+
+© [crossroads inc.](https://crssrds.jp/)
+
+- 改変して、自分の町のスタンプラリーとして自由に公開できます
+- 公開するときも、`LICENSE` ファイルは削除せずに残してください
+- `checkpoints.json` の内容や、自分で書き足したコードは、書いた人のものです
+
+### 使っているもの
+
+このテンプレートは、次のものを使っています。それぞれの利用条件に従ってください。
+
+| 名前 | 用途 | 利用条件 |
+|---|---|---|
+| [Leaflet](https://leafletjs.com/) 1.9.4 | 地図の表示 | [BSD 2-Clause License](https://github.com/Leaflet/Leaflet/blob/main/LICENSE)。unpkg から読み込んでいる |
+| [地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)（標準地図） | 地図の画像 | [国土地理院コンテンツ利用規約](https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html)。地図の右下に出典を表示している |
+
+地図の右下に表示される「Leaflet」「地理院タイル」の表示は、出典の表示です。公開するときも消さないでください。
