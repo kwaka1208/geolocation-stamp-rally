@@ -303,6 +303,10 @@ async function init() {
   el.reset.addEventListener('click', reset);
   // ページを離れるときは、追跡を止める（geo.js の stopWatching）
   window.addEventListener('pagehide', stopWatching);
+  // 「戻る」でこのページに戻ってきたときは、追跡をやり直す
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted && el.intro.hidden && !DEMO_MODE) start();
+  });
 }
 
 init();
