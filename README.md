@@ -35,3 +35,7 @@
 
 - 地図ライブラリ: [Leaflet](https://leafletjs.com/) 1.9.4
 - 地図: [地理院タイル](https://maps.gsi.go.jp/development/ichiran.html)（出典の表記が必要）
+
+## ライセンス
+
+[MIT License](LICENSE) です。改変して、自分の町のスタンプラリーとして自由に公開できます。地図（地理院タイル）とLeafletには、それぞれの利用条件があります。
